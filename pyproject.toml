@@ -14,7 +14,7 @@ dependencies = [
     "langgraph-checkpoint-postgres>=3.2.1,<4",  # Postgres backend; >=3.1.3 fixes namespace-dot leak; LIKE-prefix behaviour verified on 3.2.1
     "asyncpg>=0.32",
     "pgvector>=0.5.1",
-    "openai>=3.58",                   # embeddings (or compatible client)
+    "openai>=3.60.0",                   # embeddings (or compatible client)
     "pydantic>=2.14",
     "structlog>=26.1",
     "python-dotenv>=1.2.4",
